@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications.
-! Version: 2026-11-15T10:14:44Z
+! Version: 2026-11-22T10:35:00Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/cudios-dev/adfilters
 ! License: MIT
-! Rules: 778
+! Rules: 776
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -215,7 +215,6 @@ facebook.com##+js(rc, prevent-scrolling, body, stay)
 fanblogs.jp##.aff-notice
 fandom.com##.marketing-notifications
 fdoc.jp##.appli_banner_box
-fdownload.app##.section-app-fb
 fedex.com##fedex-smart-banner
 fedex.com##trk-shared-smart-app-banner
 filmarks.com##.c-header-download-banner
@@ -234,7 +233,6 @@ gadgets360.com###bnotify
 gamingbible.com,ladbible.com,sportbible.com,tyla.com,unilad.com,uniladtech.com##.soft-notification-modal_modal__8KcpZ
 geeksforgeeks.org###openInApp-modal
 gemini.google.com##.get-app-banner
-genius.com##.android_banner
 glas-javnosti.rs##.skini
 goodreads.com##+js(set-cookie, blocking_sign_in_interstitial, true)
 google.com##+js(set-local-storage-item, mapslitepromosdismissed, 1)
@@ -259,7 +257,6 @@ instagram.com##._acc8
 investing.com,waifulabs.com##.bottom-0.fixed
 izi.travel##.app_message
 izumi.jp###s_header[style="top: 84px;"]:style(top: 0 !important;)
-johnsoncitypress.com##.web-promo-designer
 joinhandshake.com,online.rsb.ru#@#.notifications-wrapper
 jp-m.banggood.com##+js(rc, show-app-bar, , stay)
 klipy.com##.z-\[60\]
@@ -292,6 +289,7 @@ m.yelp.be,m.yelp.ca,m.yelp.co.jp,m.yelp.co.nz,m.yelp.co.uk,m.yelp.com,m.yelp.com
 mail.google.com###sdppromo
 makemytrip.com##body:style(overflow: unset !important)
 makerworld.com##body:style(overflow: auto !important; position: initial !important;)
+me-qr.com##.modal-apps
 mega.nz#@#.notification-button
 mercari.com###getTheAppFooter
 metar-taf.com##.download-info
@@ -346,6 +344,7 @@ relax-job.com##.js-smartapp-banner
 s.tabelog.com##+js(set-cookie, ignore_language_guide, true)
 safeway.ca#@#.mobile-app-banner
 sammobile.com##+js(set-local-storage-item, request-permission-modal, 1)
+sauna-ikitai.com##.l-headerApp
 search.brave.com###usage-metrics-notice
 sfgate.com##.row1:has([aria-label="Get our ad-free app"])
 shop-apotheke.com##+js(set-session-storage-item, ErxModal, true)
@@ -357,7 +356,6 @@ slickdeals.net##body:style(overflow: auto !important; position: initial !importa
 smocca.jp##+js(set, history.state, undefined)
 snkrdunk.com##a.d-block[href="https://snkrdunkapp.page.link/ZwvZ"]
 soundcloud.com##.l-front-mobile-teaser
-soundcloud.com##.mobileApps
 sp.live.nicovideo.jp##.ga-ns-app-alert-dialog
 speedtest.net##.modal-overlay
 speedtest.net##.result-area-ad

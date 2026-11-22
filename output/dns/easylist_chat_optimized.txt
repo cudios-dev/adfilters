@@ -1,7 +1,7 @@
 # Title: EasyList Chat Widgets (Optimized) (DNS/hosts format)
-# Version: 2026-11-15T10:14:44Z
+# Version: 2026-11-22T10:35:00Z
 # Homepage: https://github.com/cudios-dev/adfilters
-# Domains: 182
+# Domains: 181
 #
 0.0.0.0 247-inc.net
 0.0.0.0 24nettbutikk.chat
@@ -66,7 +66,6 @@
 0.0.0.0 console.rul.ai
 0.0.0.0 conversationalsdevelopment.nl
 0.0.0.0 conversiobot.com
-0.0.0.0 craft-talk.com
 0.0.0.0 daktela.com
 0.0.0.0 directtalk.com.br
 0.0.0.0 echatsys.com

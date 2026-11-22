@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Chat Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Chat.
-! Version: 2026-11-15T10:14:44Z
+! Version: 2026-11-22T10:35:00Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/cudios-dev/adfilters
 ! License: MIT
-! Rules: 251
+! Rules: 252
 !
 /creame-whatsapp-me/public/js/joinchat.min.js
 /wp-content/plugins/click-to-chat-for-whatsapp/*
@@ -90,7 +90,7 @@
 ||contivio.com/Chat2/
 ||conversationalsdevelopment.nl^$third-party
 ||conversiobot.com^$third-party
-||craft-talk.com^$third-party
+||craft-talk.com^$third-party,domain=~support.kaspersky.com|~support.kaspersky.com.br|~support.kaspersky.ru
 ||crisp.chat^$~image,third-party
 ||daktela.com^$third-party
 ||directtalk.com.br^$third-party
@@ -222,7 +222,8 @@
 ||userlike-cdn-widgets.*.amazonaws.com^
 ||vergic.com^$third-party
 ||verint-cdn.com^$third-party
-||virtualspirits.com/vsa/chat.js
+||virtualspirits.*/vsa/chat-*.js
+||virtualspirits.*/vsa/chat.js
 ||visitor.chat^$third-party
 ||w.replied.chat^$third-party
 ||wbot.chat^$third-party

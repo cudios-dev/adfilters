@@ -1,5 +1,5 @@
 # Title: EasyList Social Widgets (Optimized) (DNS/hosts format)
-# Version: 2026-11-15T10:14:44Z
+# Version: 2026-11-22T10:35:00Z
 # Homepage: https://github.com/cudios-dev/adfilters
 # Domains: 61
 #

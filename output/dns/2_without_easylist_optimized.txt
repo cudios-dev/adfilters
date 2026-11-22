@@ -1,7 +1,7 @@
 # Title: AdGuard Base Filter - Without EasyList (Optimized) (DNS/hosts format)
-# Version: 2026-11-15T10:14:44Z
+# Version: 2026-11-22T10:35:00Z
 # Homepage: https://github.com/cudios-dev/adfilters
-# Domains: 12,900
+# Domains: 12,907
 #
 0.0.0.0 000c34b44b.1c3139f0ca.com
 0.0.0.0 0036abb78a.0c3ff350ec.com
@@ -2425,6 +2425,7 @@
 0.0.0.0 alpaca.wingmantracker.com
 0.0.0.0 am.justtube.net
 0.0.0.0 amaerodactylon.com
+0.0.0.0 amazingfork.com
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 amcdn.vn
 0.0.0.0 amdcwiptibfy.in
@@ -3734,6 +3735,7 @@
 0.0.0.0 cheat-games-page.goasrv.com
 0.0.0.0 cheatmap.goasrv.com
 0.0.0.0 cheesecafe2.go-static.info
+0.0.0.0 cheeseoverlordsaline.com
 0.0.0.0 cheetah.gaptry.com
 0.0.0.0 cheetah.songrender.com
 0.0.0.0 cheetah.stolenboats.info
@@ -4165,6 +4167,7 @@
 0.0.0.0 controversychilly.com
 0.0.0.0 contuselegator.com
 0.0.0.0 conuber.getyoursafelink.com
+0.0.0.0 conventionalresponse.com
 0.0.0.0 convergeselect.net
 0.0.0.0 convertap.com
 0.0.0.0 converti.se
@@ -7974,6 +7977,7 @@
 0.0.0.0 na54.go-static.info
 0.0.0.0 na55.go-static.info
 0.0.0.0 nakedreel.com
+0.0.0.0 namebrain.org
 0.0.0.0 narwhal.bounty.studio
 0.0.0.0 nas.exasrv.com
 0.0.0.0 ne.8kjqhjz82xu6fb4b4516829.cfd
@@ -8387,6 +8391,7 @@
 0.0.0.0 pnq.babcoxmediainc.com
 0.0.0.0 pnzekbgdcsumd.com
 0.0.0.0 pocketads.pl
+0.0.0.0 pockett3.com
 0.0.0.0 podawacz.cmcmedia.pl
 0.0.0.0 polarbear.codeday.org
 0.0.0.0 polarbear.conermurphy.com
@@ -9599,6 +9604,7 @@
 0.0.0.0 samsungtvads.com
 0.0.0.0 sanjagh.com
 0.0.0.0 saprouter.notifysrv.com
+0.0.0.0 saqtuwrryaft.in
 0.0.0.0 sat.cellordion3.net
 0.0.0.0 sat.dipamaid.net
 0.0.0.0 sat.fevilsor5.net
@@ -12861,6 +12867,7 @@
 0.0.0.0 zhunquedepankoufenxi.goaserv.com
 0.0.0.0 zi5o63t.el6hzguwug35zv8iy27u6b6tgjky9.cyou
 0.0.0.0 zinf6569t3zzqv17nqh.clphr5jgwogwu4rzr.cyou
+0.0.0.0 zipzirim.com
 0.0.0.0 zk3sx5zw.xyz
 0.0.0.0 zk5kgxw29.op3rv6t1x2lr18p97un1b7j1krw1.cyou
 0.0.0.0 zk7bgg5hv92lw.7gq8uw43vt97ii542rxz3on1.cyou
