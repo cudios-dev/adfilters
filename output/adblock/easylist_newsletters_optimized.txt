@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Newsletters (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Newsletters.
-! Version: 2026-11-22T10:35:00Z
+! Version: 2026-11-29T11:18:48Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/cudios-dev/adfilters
 ! License: MIT
-! Rules: 1,009
+! Rules: 1,004
 !
 -footer-newsletter.
 /BannerNewsletter.jpg
@@ -103,7 +103,6 @@
 aarp.org##.uxdia-c-widget--newsletter
 abeautifulmess.com,afamilyfeast.com,airandspaceforces.com,autovisie.nl,bedrock.nl,culy.nl,gadgetonhand.com,jmouders.nl,manners.nl,metronieuws.nl,nsmbl.nl,spendwithpennies.com,thebestcakerecipes.com,ubn.news,want.nl##.block-subscribe
 abhyrama.com,allthings.how,armageddonexpo.com,businesstech.co.za,buttondown.com,channelnews.com.au,dashbit.co,itsfoss.com,jurist.org,nobodyaskedforthis.lol,pandotrip.com,pissdaily.com,reasonstobecheerful.world,rigzone.com,sfist.com##.subscribe-form
-about.gitlab.com,aeiou.pt,appfigures.com,blog.google,captimes.com,carwashpro.nl,challenges.fr,cined.com,cnnturk.com,dnevnik.bg,eff.org,financemagnates.com,foxnews.com,frandroid.com,infrasite.nl,news247.gr,omroepmax.nl,pitcherlist.com,revistaoeste.com,rijschoolpro.nl,securityaffairs.com,spoorpro.nl,superdeluxeedition.com,taxipro.nl,thecanadianpressnews.ca,uploadvr.com,usmagazine.com,visualstudiomagazine.com,wayfairertravel.com,wine-searcher.com,wsbtv.com,zelfrijdendvervoer.nl##.newsletter-form
 academic.oup.com##.widget-OUPEmailAlerts.widget
 acouplecooks.com,dinneratthezoo.com,eatyourselfskinny.com,gimmedelicious.com,inquiringchef.com,lilluna.com,noracooks.com,simplifylivelove.com,studyfinds.org,tastesbetterfromscratch.com,therecipecritic.com,tutti-dolci.com,veggiekinsblog.com,vindulge.com##.block-email
 acouplecooks.com,eatingbirdfood.com,eatyourselfskinny.com,feelgoodfoodie.net,fitfoodiefinds.com,healthyfitnessmeals.com,iambaker.net,iowagirleats.com,lilluna.com,meaningfuleats.com,runningonrealfood.com,selfproclaimedfoodie.com,thecookierookie.com,thefoodcharlatan.com,tonisrecipes.com,whiskaffair.com##.block-save-recipe
@@ -138,6 +137,10 @@ algemeiner.com##.formnews
 all3dp.com##+js(rc, root-modal-container-open, body, stay)
 allevents.in##.bottom-right-subscribe
 allmusic.com,texasattorneygeneral.gov,theconversation.com,usrtk.org##.promo
+allrecipes.com,cruisecritic.com,foodandwine.com,kob.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thespruceeats.com,travelandleisure.com,tripsavvy.com,verywellhealth.com,verywellmind.com##.preloaded_lightbox
+allrecipes.com,cruisecritic.com,foodandwine.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thespruceeats.com,travelandleisure.com,tripsavvy.com,verywellhealth.com,verywellmind.com##.fb_lightbox-overlay
+allrecipes.com,foodandwine.com,seriouseats.com,shape.com,simplyrecipes.com,southernliving.com,thespruceeats.com,travelandleisure.com,tripsavvy.com,verywellhealth.com,verywellmind.com##html,body:style(overflow: auto !important; position: initial !important;)
+almanac.com##.block-listraksubscribe-block
 almanac.com##.newsletter-incontent
 almanac.com##.newsletters-signup-wrapper
 alsterrunde.com,beautifulpublicdata.com,codereliant.io,evinfocus.com,gardinerbryant.com,gkogan.co,leicester.news,livpost.co.uk,micahflee.com,newslttrs.com,overkill.wtf,oxfordclarion.uk,ppc.land,scarletink.com,simone.org,this.weekinsecurity.com##.kg-signup-card
@@ -148,7 +151,6 @@ ambrook.com##+js(set-cookie, ar-newsletter-promo-dismissed, 1)
 americanmilitarynews.com###homeSignUp
 americastestkitchen.com###piano-modal-backdrop
 americastestkitchen.com##body,html:style(overflow: auto !important; position: initial !important;)
-analyticsindiamag.com,bons-plans-elise.fr,gastgewerbe-magazin.de,houseandleisure.co.za,lalaskinessentials.com,parametric-architecture.com,redhuntlabs.com,swidget.com,syntagmawatch.gr,techbomb.ca,tlv1.fm,whereyourebetween.com##.elementor-popup-modal
 ancient-origins.net##.block-ao-activecampaign
 androidauthority.com##[class] > [class] > form[class]
 androidcentral.com,gamesradar.com,tomsguide.com##.slice-container-newsletterForm
@@ -157,6 +159,7 @@ androidheadlines.com##.widget-ahsubscribe
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,fextralife.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hotcars.com,makeuseof.com,movieweb.com,pocket-lint.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-promotion-offer:has(.newsletter-promotion-large)
 androidpolice.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,kunstenfestivalwatou.be,makeuseof.com,movieweb.com,pocket-lint.com,polygon.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.footer-newsletter
 anthropologie.com,freepeople.com,urbanoutfitters.com##.c-pwa-email-signup--footer
+antithesis.com##.news
 aol.com##.rmp-module__newsletter-signup
 apa.org##.newsletter-subscription
 apnews.com,heraldnet.com,inquirer.com,newsnationnow,njbiz.com,parent.com,thehill.com,therecord.com##body,html:style(overflow: auto !important; position: initial !important;)
@@ -173,7 +176,6 @@ askleo.com###block-13
 askleo.com###block-14
 askleo.com###block-16
 askleo.com,musically.com###block-15
-aspicyperspective.com,dailyveganmeal.com,downshiftology.com,feastingathome.com,foodiecrush.com,healthyrecipesblogs.com,neighborfoodblog.com,ohsheglows.com,ohsweetbasil.com,onceuponachef.com,prowrestlingstories.com,rakskitchen.net,sundaysuppermovement.com,thecountrycook.net,wideopencountry.com,wyseguide.com##.cls-inserted
 assos.com##+js(set-cookie, popup-newsletter, true)
 atgames.us##+js(set-local-storage-item, theme:popup-appeared, true)
 atlasobscura.com##.js-email-ask-form
@@ -184,9 +186,8 @@ audioholics.com,theconversation.com##body:style(overflow: auto !important;)
 avclub.com,jezebel.com,pastemagazine.com##+js(set-cookie, pm_email_popup_status, 1)
 awardsradar.com##+js(set-cookie, g1_popup_disabled, 1)
 babiesrus.ca,toysrus.ca##+js(set-cookie, isNewsletterPopupShown, false, , reload, 1)
-ballotpedia.org###email-update-small
-ballotpedia.org##.drift-widget-email-capture
 bankinfosecurity.com###section-newsletter-blk
+barchart.com##.bc-news-subscription-tmpl
 barnesandnoble.com##.for-email
 battlefordsnow.com,everythinggp.com,farmnewsnow.com,fraservalleytoday.ca,larongenow.com,lethbridgenewsnow.com,meadowlakenow.com,nanaimonewsnow.com,panow.com,rdnewsnow.com###website_ticker
 bbc.com###zephr-message
@@ -208,7 +209,6 @@ blog.mozilla.org,blog.nightly.mozilla.org###newsletter-subscribe
 bloomberg.com##.inline-newsletter-top
 bobvila.com,futurism.com##.newsletter-container
 bonappetit.com##.persistent-bottom
-bookforum.com,fairplanet.org,monstersandcritics.com,ny1.com,realclearpolitics.com,realclearscience.com,tubefilter.com,zentrum-der-gesundheit.de##.overlay
 booking.com##.gta-link-track
 boredpanda.com,todayonline.com##.subscription-block
 borsonline.hu,faroutmagazine.co.uk,magyarnemzet.hu,metropol.hu,ripost.hu,thecaterer.com,veol.hu,vg.hu##.subscription-box
@@ -232,7 +232,7 @@ canadiantire.ca##.footer-social-share-icon__container-1
 canadiantire.ca##.nl-email-sticky-banner
 capital.fr##.pmcInsert
 carboncredits.com##body,html:style(overflow: auto !important; position: initial !important;)
-carnewschina.com##.nwsl-adv
+carnegieendowment.org,iranwire.com,lifesitenews.com,payloadspace.com,proofpoint.com,sciencetimes.com,techtimes.com##.subscribe-block
 cbssports.com##.Newsletter-container
 ccm.net,commentcamarche.net,journaldesfemmes.fr,journaldunet.com,linternaute.com##.nl-box
 census.gov##.uscb-email-subscription
@@ -279,7 +279,6 @@ core.app##+js(set-local-storage-item, show-email-intake-form, false)
 correiobraziliense.com.br##.revue-embed
 cosmopolitan.fr,marieclaire.fr##.NewsletterBox
 costco.com##[data-testid="emailsignupform--all"]
-cremaoggi.it,cremonaoggi.it,cremonasport.it,crypto.news,diocese.mc,heelhollandbakt.nl,ici.radio-canada.ca,mikebloomberg.com,miningweekly.com,oglioponews.it,patijinich.com,smnovella.com,solidaarisuus.fi,superdeluxeedition.com,trustedreviews.com##.newsletter-popup
 crn.com##.ad-imu-sticky
 crucial.com,magazines.com,napacanada.com##.email-signup
 crutchfield.com##.footer-card-email
@@ -296,6 +295,7 @@ cybersecuritynews.com##.vc_raw_html
 dailydot.com##footer
 dailydot.com,folhape.com.br##.newsletter-button
 dailymemphian.com,thekitchn.com##.EmailSignup
+dansinker.com##[x-data="newsletter"]
 datacenterdynamics.com##.block-channel_subscription
 datacenterdynamics.com,sdxcentral.com##.js-mktoFormBlock
 decider.com##.widget__newsletter
@@ -307,7 +307,6 @@ democracynow.org###daily_digest_modal
 democracynow.org##.home_daily_digest
 dennikn.sk##.e_newsletters
 denvergazette.com,gazette.com###nsltr
-designboom.com##.rail--nlsticky
 designmynight.com,soaps.sheknows.com,theblaze.com##.newsletter__container
 destructoid.com##.wp-block-gamurs-newsletter
 dgb.de##+js(rc, js-show-newsletter-popup, , stay)
@@ -384,7 +383,6 @@ francetvinfo.fr##.o-optin-newsletter
 freedert.online,rtde.tech##.Subscription-isReact
 freesmsgateway.com##+js(acs, $, modal_newsletter)
 frommybowl.com,lgbtqnation.com##.is-style-default
-frontrunners.ca,fruugo.co.uk,lull.com,otterbox.com,pulseuniform.com,saksfifthavenue.com,shop.pbs.org,szucstermekek.com,trutone.ca,zumub.com##body:style(overflow: auto !important; position: initial !important;)
 fsf.org##.portlet-static-supporter
 ft.com##.article__content-sign-up
 ft.com##.n-sliding-popup
@@ -416,11 +414,12 @@ goldmansachs.com##.gs-subscribe
 golem.de##.go-newsletter-box-container
 goodrx.com###placement-replace-newsletter-inline
 gourmetfoodstore.com##+js(set-cookie, SuppressInterstitial, true, , reload, 1)
-graeters.com,netshoes.com.br,oficialfarma.com.br,shoestock.com.br##.newsletter-container
+greynoise.io##.sidebar-subscribe-box
 gtaservers.org##+js(set-local-storage-item, np-west-signup-seen-2, 1)
 guidingtech.com##.home-form
 guinnessworldrecords.com###newsletter-wrap-b2c
 guitarcenter.com##.bg-borderMoreLightColor
+gulfnews.com###article-nl-wrap
 gurufocus.com##.el-dialog__wrapper
 gurufocus.com##.v-modal
 habr.com##.digest-subscription
@@ -432,7 +431,6 @@ hdblog.it,hdmotori.it###overlay
 health.com,lifewire.com##.newsletter-dialog-header-link
 health.harvard.edu##.sticky-popup
 health.harvard.edu##.welcome-popup
-health.harvard.edu##body:style(overflow: auto !important; position: initial !important;)
 helpnetsecurity.com##.bar
 historynewsnetwork.org,hnn.us,itsfoss.com,therighthairstyles.com##.hero
 hmart.com##.vtex-flex-layout-0-x-flexRow--newsletter
@@ -444,6 +442,7 @@ hypebeast.com##.article-email-signup-wrapper
 ibtimes.co.uk,ibtimes.com,latintimes.com,musictimes.com##.newsletter-in-article
 ifixit.com##html,body:style(overflow: auto !important; position: initial !important;)
 iflscience.com##.header-secondary
+iflscience.com##.subscribeBox
 igeeksblog.com##.quick-tips
 ign.com###pit-below-all-content
 ign.com##.box-wrapper:has(> .promo-card)
@@ -455,7 +454,6 @@ independent.co.uk###footerPrompt
 indiatoday.in##.rhs_banner_widget
 indiegogo.com##.layoutFooter-newsletterSignUp-form
 inews.co.uk##.inews__email-signup
-influxdata.com##.pos-signup-bg
 infomoney.com.br##.im-cta
 informationisbeautiful.net##+js(set-cookie, iib_signup_popup, -1)
 insideclimatenews.org##.icn-newsletter-block
@@ -480,7 +478,7 @@ jocooks.com##.block-media-feature-image
 jointhefollowup.com,lowpass.cc,objectivebayesian.com,readergrev.com##+js(set-cookie, popup_closed, true)
 jpost.com###premium-link
 justgeek.fr##.cs-entry__subscribe
-kbb.com##.wp-block-kbb-email-subscription-form
+justjared.com,theblast.com##.tpd-newsletter-card
 kcrw.com##.CTAnewsletter
 kcur.org,keranews.org,kpbs.org,publicradiotulsa.org,statenews.org##.PromoD
 kermitlynch.com##+js(set-cookie, hidePopUp, true)
@@ -504,7 +502,6 @@ lawandcrime.com##.o-callout__newsletter
 leadership.ng,openculture.com##.mailster-form
 lefigaro.fr##.fig-newsletter-box
 legit.ng##.c-footer-subscribe
-leicester.news,mbconfidential.com,news.itsfoss.com,thecyclingweek.com,untappedcities.com,words.filippo.io##.subscribe-cta
 lematin.ma##.newsletterPopupBtn
 letsencrypt.org##.footer-newsletter-col
 libhunt.com##.bottom-wrapper
@@ -514,11 +511,10 @@ llbean.com##.Footer_email-form
 logicool.co.jp##body[style="overflow: hidden;"]:style(overflow: auto !important;)
 logitech.com##body,html:style(overflow: auto !important; position: initial !important;)
 logitechg.com##.email-subscription
+london.edu##.C270_CtaContainer_cta-container__content___JdA6
 lto.de##.newsletter-layer
 lung.org##.modaal-overlay
 macys.com##.sign-up
-magicmaman.com##.js-newsletterPopupModal
-magicmaman.com##overlay
 magnolia.com##+js(set-local-storage-item, BRANCH_BANNER_PAGE_LOAD, 1)
 magnolia.com##+js(set-local-storage-item, EMAIL_CAPTURE_MODAL_STOP, 1)
 maketecheasier.com##.newsub-box
@@ -603,9 +599,9 @@ newegg.ca,newegg.com##.subscribe-box
 newrepublic.com##.blink-sdk-widget-container
 newrepublic.com##html:style(overflow: auto !important)
 news-medical.net###topic-notification-signup-box
-news.ballotpedia.org##.wp-block-cover
 newsbreak.com##.bg-blue-link
 newscientist.com##.NewsletterPromotion
+newscientist.com##.NewslettersPanel
 newsmax.com###EmailSignupContainer
 newsmax.com###nmsbma__container
 newsnationnow.com##.site-header__signup
@@ -616,7 +612,6 @@ nikkei.com##div[data-newsletter-popup-container]
 nordstrom.com##.tfCi0
 notthebee.com##.overflow-hidden.bg-blue-700
 notthebee.com##.rounded-lg.px-6
-notthebee.com,nysun.com,zentrum-der-gesundheit.de##.bottom-0.fixed
 npr.org##.navigation__newsletters
 nyanpedia.com##a[href="https://info.ipet-ins.com/emagazine_subscribe_nyanpedia.html"] > img
 nymag.com,thecut.com,vulture.com##.text-form-wrapper
@@ -646,6 +641,8 @@ pbs.org##.subscribe__form-wrapper
 pcastuces.com###newsletter_descri
 pcastuces.com###newsletter_titre
 pcastuces.com##.inscriptionmail
+pcguide.com##.newsletter-block-wrapper
+pcliquidations.com##.pclHotDeals
 pcmag.com##div[x-init*="initNewsletter"]
 pcworld.com##.TrendingBar__item--subscribe
 penguinrandomhouse.com##.sgnup
@@ -674,7 +671,6 @@ prompthero.com##.sign-up-modal
 prompthero.com##body:style(overflow:initial!important)
 psychcentral.com###modal-host
 psychcentral.com##body,html:style(overflow: auto !important; position: initial !important;)
-psychologytoday.com##.blog-entry--subscribe-form
 publicdomainreview.org##.exit-modal__shade
 pureinfotech.com##.newswrapper-wrapper
 qz.com##+js(set-cookie, exitIntentShown, true)
@@ -683,8 +679,6 @@ railsnotes.xyz##+js(set-cookie, exit-intent, true)
 ransomnews.com##.rn-scp
 rawstory.com###piano-infobar-container
 reason.com##.single-post-signup-box
-reigningchamp.com###ltkpopup-overlay
-reigningchamp.com,ruralking.com###ltkpopup-container
 religionnews.com##.rns-article-signup-blurb-wrap
 religionnews.com##.rns-immigration-popup-overlay
 religionnews.com##.rns-promo-banner
@@ -696,6 +690,7 @@ reuters.com##.regular-article-layout__newsletter__3wzPk
 robbreport.com##.newsletter-link
 robbreport.com##.signup-newsletter-sidebar
 rocket-boys.co.jp##.fixed-bottom
+rog.asus.com##.subscribeEDM
 rona.ca##.enewsSubscribeModal
 rottentomatoes.com##.footer__newsletter-block
 rt.com##.subscribe-layout
@@ -704,6 +699,8 @@ salon.com##.sub_promo
 samsclub.com##.sc-footer-desktop-sect01
 saucerco.com##+js(set-cookie, newsletter-newsletter-popup, true)
 scaleofuniverse.com##+js(set-local-storage-item, email-subscribe-check-41be04a9, false)
+sciencealert.com##.bg-sciencealert-yellow
+sciencealert.com##.sciencealert-subscribe-form
 sciencefocus.com,trains.com###newsletterContainer
 sciencenews.org###newsletter-helper
 sciencenews.org##.zephr-form-container
@@ -717,7 +714,6 @@ seattletimes.com##+js(set-cookie, st_newsletter_splash_desktop_seen, true)
 securityweek.com##+js(rc, pum-open-overlay, body, stay)
 securityweek.com##.security-newsletter-container
 securityweek.com##.sw-newsletter
-semafor.com###inline-business-form
 semafor.com##+js(set-session-storage-item, floating-sign-up-dismissed, true)
 sentinelone.com##.widget_s1_signup
 sfgate.com##[href="https://link.sfgate.com/join/signup-sfgate"]
@@ -753,7 +749,6 @@ sportskeeda.com##body:style(overflow: auto !important; position: initial !import
 statista.com###infographicNewsletter
 statista.com##body,html:style(overflow: auto !important; position: initial !important;)
 statnews.com##.stat-hubspot-signup
-steamdeckhq.com###mailerlite-form_1
 stereogum.com##.subscribe-article
 storm.mg###lock_pre_desc
 streamily.com##+js(set-cookie, email_modal, true)
@@ -812,7 +807,6 @@ theletter.jp###js-sticky-footer
 thelogic.co##.wpcf7-form
 thelondoneconomic.com,washingtoncitypaper.com##.widget_mc4wp_form_widget
 themoscowtimes.com##.newsletterbanner
-thenation.com##.email-signup-module
 thenewstack.io###tns-post-newsletter
 thenextweb.com##.c-channel__cta
 thenextweb.com##.channel-cta
@@ -847,6 +841,7 @@ topgear.com##[data-testid="NewsletterFooter"]
 topuniversities.com##.subscribe_news_letter
 tp-link.com##.tp-follow-container
 triblive.com##.related
+tsunagujapan.com##html,body:style(overflow: auto !important; position: initial !important;)
 tweaktown.com###tt-daily-prompt
 tweaktown.com##+js(rc, modal-open, body, stay)
 tweaktown.com##.right_subscribe

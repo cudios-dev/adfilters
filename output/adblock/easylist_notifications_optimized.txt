@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications.
-! Version: 2026-11-22T10:35:00Z
+! Version: 2026-11-29T11:18:48Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/cudios-dev/adfilters
 ! License: MIT
-! Rules: 776
+! Rules: 769
 !
 -push-notification.$domain=~github.com
 -push-notification/$domain=~github.com
@@ -189,16 +189,13 @@ copilot.microsoft.com##body,html:style(overflow: auto !important; position: init
 cosmos.so##+js(set, Object.prototype.disablePaginationLimitForLoggedOut, true)
 crealitycloud.com##+js(set-local-storage-item, closeGuideRegisterTime, 1)
 crealitycloud.com##+js(set-local-storage-item, permission_open_push, 1)
-cricbuzz.com##.cbz-leaderboard-banner
 crunchbase.com##+js(set-local-storage-item, entity-limiter-views, $remove$)
 cryptonews.net##.download_the_app
 daadscholarship.com##+js(abort-on-property-write, LaraPush)
-dawn.com###consent-dialog
 deepl.com###callout-subtitle-chromeExtensionPromo
 deepl.com##+js(set-session-storage-item, LMT_browserExtensionPromo.displayed, true)
 deribit.com##+js(set-local-storage-item, appCardSeen, true)
 downace.com##+js(acis, requestPermission)
-duck.ai##[aria-label="Duck.ai works best in our private and free DuckDuckGo app!"]
 duckduckgo.com##.ddg-extension-hide
 duckduckgo.com##.js-atb-banner
 duckduckgo.com##.legacyMobileHomepage_atbBadge__Wau98
@@ -245,7 +242,6 @@ hindustantimes.com##.openAppButtonEcho
 homes.co.jp##.mod-smartAppBanner
 homes.co.jp##aside[aria-label="LIFULL HOME'S 無料アプリでもっと便利に"]
 iclarified.com##.pushmodal
-ifunny.co##body,html:style(overflow: auto !important; position: initial !important;)
 imgur.com###getAppButton
 imgur.com##.SmartAppBanner-wrapper
 inews.hket.com##+js(rc, no-scroll, html, stay)
@@ -262,10 +258,11 @@ jp-m.banggood.com##+js(rc, show-app-bar, , stay)
 klipy.com##.z-\[60\]
 kogan.com###footer-native-banner
 ktoo.org##+js(set-cookie, modalDismissed, 1)
-leicester.news##.kg-cta-content-app
 lemon8-app.com##.pc-reflow
+levels.fyi##.download-app-promo-module-scss-module__g5Zuta__downloadAppPromoContent
 lightinthebox.com##.top_open_app
 lightnovelworld.com##html:style(overflow: auto !important;)
+linkedin.com##.windows-app-upsell
 linkedin.com##body:style(overflow: auto !important; position: initial !important;)
 livemint.com##.echoOpeninApp
 livescore.com##.android
@@ -292,7 +289,6 @@ makerworld.com##body:style(overflow: auto !important; position: initial !importa
 me-qr.com##.modal-apps
 mega.nz#@#.notification-button
 mercari.com###getTheAppFooter
-metar-taf.com##.download-info
 mobi24.net#@#a[href^="http://www.mobi24.net/"]
 mobi24.net#@#a[href^="https://www.mobi24.net/"]
 moneycontrol.com##.get_app_sticky_btn
@@ -317,6 +313,7 @@ openstreetmap.org,rescuetime.com#@#.web-notification
 otvet.mail.ru#@#.js-notifications-button
 patreon.com##+js(aeld, touchmove, preventDefault)
 paypal.com###PPAppDownloadBannerContainer
+pbtech.co.nz##.pb-app
 pdf.wondershare.jp##.b-downloadbox
 people.com##.people-sc-block-featuredlink--people-app-promo
 perplexity.ai##+js(set-session-storage-item, appDownloadBannerDismissed, true)
@@ -328,7 +325,6 @@ podbean.com##.download-dialog
 post-gazette.com##.pg-notifybox
 qatarairways.com##.appstore
 redbull.com###bottom-notifications
-reddit.com###xpromo-bottom-sheet
 reddit.com###xpromo-small-header.mr-xs
 reddit.com##+js(aeld, block-body-scrolling)
 reddit.com##+js(rc, scroll-disabled, body, stay)
@@ -354,9 +350,7 @@ similarweb.com##+js(rc, app-banner-parent, body, stay)
 similarweb.com##.app-header:style(top:0 !important)
 slickdeals.net##body:style(overflow: auto !important; position: initial !important;)
 smocca.jp##+js(set, history.state, undefined)
-snkrdunk.com##a.d-block[href="https://snkrdunkapp.page.link/ZwvZ"]
 soundcloud.com##.l-front-mobile-teaser
-sp.live.nicovideo.jp##.ga-ns-app-alert-dialog
 speedtest.net##.modal-overlay
 speedtest.net##.result-area-ad
 speedtest.net##body:style(overflow: auto !important)
@@ -369,7 +363,6 @@ tbsnews.net###___tbspushdiv
 techwalla.com##.component-push-notification
 temu.com##div[style="height:0.66rem"]
 tenor.com##.LanguageBanner
-tenor.com##.UpsellPill
 thehindu.com##.read-in-app-floating-btn
 thehindu.com,thehindubusinessline.com###gsi_overlay
 themonthly.com.au##+js(set-local-storage-item, rn, $remove$)

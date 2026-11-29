@@ -1,7 +1,7 @@
 # Title: EasyList Cookie List (Optimized) (DNS/hosts format)
-# Version: 2026-11-22T10:35:00Z
+# Version: 2026-11-29T11:18:48Z
 # Homepage: https://github.com/cudios-dev/adfilters
-# Domains: 313
+# Domains: 316
 #
 0.0.0.0 9jdq2a.poco.de
 0.0.0.0 acconsento.click
@@ -111,6 +111,7 @@
 0.0.0.0 consentik.com
 0.0.0.0 consentmanager.net
 0.0.0.0 consentmo-geo.com
+0.0.0.0 consentmodebanner.com
 0.0.0.0 consenttool.haendlerbund.de
 0.0.0.0 conso.gransnet.com
 0.0.0.0 controlcookies.com
@@ -256,12 +257,14 @@
 0.0.0.0 privacy-center.org
 0.0.0.0 privacy.claytonhomes.com
 0.0.0.0 privacy.clion.agency
+0.0.0.0 privacy.diepresse.com
 0.0.0.0 privacy.fcbcookies.cat
 0.0.0.0 privacy.footmercato.net
 0.0.0.0 privacy.francoisesaget.com
 0.0.0.0 privacy.heidi.news
 0.0.0.0 privacy.letemps.ch
 0.0.0.0 privacy.luxair.lu
+0.0.0.0 privacy.maison-travaux.fr
 0.0.0.0 privacybee.com
 0.0.0.0 privacylab.it
 0.0.0.0 privacymanager.io

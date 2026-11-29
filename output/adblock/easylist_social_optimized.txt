@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Social Widgets (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Social.
-! Version: 2026-11-22T10:35:00Z
+! Version: 2026-11-29T11:18:48Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/cudios-dev/adfilters
 ! License: MIT
-! Rules: 1,647
+! Rules: 1,641
 !
 -ShareButton2.
 -Social-Sidebar/
@@ -417,7 +417,6 @@
 12tomatoes.com##.sharetocare-popup
 1movies.bz,avira.com,betakit.com,byjus.com,commentpicker.com,foxbusiness.com,foxnews.com,hakaimagazine.com,hollywoodlife.com,homemark.co.za,ilgiornale.it,iphoneitalia.com,malaymail.com,maxabout.com,motorsport-xl.de,ncbi.nlm.nih.gov,novosti.rs,nu.nl,politico.eu,tennismagazin.de,thepostmillennial.com,uncnews.unc.edu##.social-sharing
 2001online.com#@#.entry-social
-24plus.ilsole24ore.com##.icon-send
 24ur.com##.flex.flex-row.items-center.justify-center.md\:justify-start.p-16.md\:p-0
 24ur.com##.w-full.md\:w-auto.h-full.flex.flex-row.items-center.justify-center.md\:justify-start.pt-16.md\:pt-0.border-t.md\:border-none.border-black\/10.dark\:border-white\/10
 40ton.net#@#.td-post-sharing-top
@@ -534,6 +533,7 @@ abc.net.au##.ShareBanner_container__OX63I
 abc.net.au##div[data-component="ShareUtility"]
 abc13.com,akkogear.com.vn,allears.net,alternet.org,andreagaleazzi.com,asmartbear.com,awfulannouncing.com,blackamericaweb.com,blogdoiphone.com,bottradionetwork.com,bukvy.org,casaegiardino.it,cbsnews.com,changer4u.com,coindesk.com,conservativebrief.com,cuevanahd.net,davidwalsh.name,dcrainmaker.com,der-bank-blog.de,deraktionaer.de,digitalinformationworld.com,diskacompanhantes.com.br,docker.com,dreambigtravelfarblog.com,esquerdaonline.com.br,foxnews.com,foxweather.com,frankenpost.de,frommers.com,futurity.org,glas-javnosti.rs,ijr.com,insuedthueringen.de,investmentexecutive.com,iranintl.com,jihlavske-listy.cz,jobportal.die-kuriere.info,justthenews.com,knowledge.wharton.upenn.edu,letras.mus.br,lettera22.it,lexisnexis.com,liliputing.com,luzmedia.co,metsul.com,nasa.gov,nazk.gov.ua,ndmais.com.br,neonyxcruises.com,netflu.com.br,netgear.com,newsreleases.sandia.gov,noataque.com.br,np-coburg.de,nypost.com,observer.com,orf.at,outkick.com,pelisplus2.ai,pink.rs,prinspetfoods.com,ptinews.com,publicdomainreview.org,radio.cz,remindmagazine.com,rozhlas.cz,saucemagazine.com,screenshot-media.com,spiked-online.com,sportintv.eu,superporn.com,tedi.com,the-decoder.com,thechunkychef.com,thegrayzone.com,therover.ca,thetoyinsider.com,thewindowsclub.com,ticketnews.com,trtafrika.com,trtarabi.com,trtbalkan.com,trtdeutsch.com,trtfrancais.com,trtrussian.com,ugames.tv,unitednews.sr,upolitics.com,usports.org,utrips.com,voetbalkrant.com,whiskeyriff.com,wielerkrant.be##.social-icons
 abc7ny.com,lineageos.org,morbidology.com,topuniversities.com,westpac.com.au##.footer-icons
+abcnews.com##.Byline__GooglePreferredSource
 abebooks.com,americanbanker.com,koaa.com,kosu.org,nbcsports.com,newatlas.com,nhpr.org,pitchbook.com,refractor.io,scrippsnews.com##.ActionBar
 abebooks.com,atlasobscura.com###footer-social-list
 abplive.com,almayadeen.net,businesstoday.in,catracalivre.com.br,gamesindustry.biz,ilmeteo.it,news18.com##.social_share
@@ -587,7 +587,6 @@ allears.net,canadaradiostations.com,canli-radyo-dinle.com,cgtnturk.com,crimeonli
 almanar.com.lb,aol.com,bergamonews.it,combinationsmag.com,coursera.org,deraktionaer.de,fantasymagazine.it,heidi.news,inforum.com,letemps.ch,liberta.it,ndmais.com.br,overwolf.com,portswigger.net,tastecooking.com,thetruthaboutcars.com,tirto.id##.share-button
 almayadeen.net,argovia.ch,augustanews.it,autozeitung.de,avolanews.it,bearingarms.com,catanianews.it,eviva.ch,flashbackfm.ch,formel1.de,glasgowtimes.co.uk,heraldscotland.com,hotair.com,ibleinews.it,latimes.com,leontinoinews.it,meridiano.net,motorsport-total.com,notonews.it,pachinonews.it,pjmedia.com,puntal.com.ar,radio24.ch,radio32.ch,radiocentral.ch,radiofm1.ch,radiomelody.ch,radiopilatus.ch,redstate.com,salisburyjournal.co.uk,sicilianews.it,siracusanews.it,sunshine.ch,tag24.de,telem1.ch,telezueri.ch,thecollegefix.com,thenational.scot,townhall.com,virginradio.ch##.social-bar
 alternet.org,audacy.com,bestlifeonline.com,comicsands.com,commondreams.org,gbnews.com,glennbeck.com,physicsworld.com,pride.com,rawstory.com,spectrum.ieee.org,theblaze.com,thefulcrum.us,upworthy.com##.share-panel
-alwatanvoice.com,atlantablackstar.com,binnews.com,blog.phylum.io,dailymail.co.uk,dailymail.com,fightcancer.org,finurah.com,gulf-times.com,iheart.com,jessekellyshow.com,jfrog.com,merriam-webster.com,noticiasaominuto.com,noticiasaominuto.com.br,sciencefocus.com,snipercentral.com,sportando.basketball,steveharveyfm.com,thehighwire.com,theshadowleague.com,thisismoney.co.uk##.share-icons
 am800cklw.com#@#.share-tools
 amarujala.com##.auw_event_share
 amazon.ae,amazon.ca,amazon.cn,amazon.co.jp,amazon.co.uk,amazon.com,amazon.com.au,amazon.com.be,amazon.com.br,amazon.com.mx,amazon.com.tr,amazon.de,amazon.eg,amazon.es,amazon.fr,amazon.in,amazon.it,amazon.nl,amazon.pl,amazon.sa,amazon.se,amazon.sg###Share
@@ -631,7 +630,6 @@ asiaone.com##.ao-share-buttons
 asiaone.com##.telegram-share-wrapper
 askubuntu.com,mathoverflow.net,nhl.com,petri.com,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.-social
 askubuntu.com,mathoverflow.net,serverfault.com,stackexchange.com,stackoverflow.com,superuser.com##.bottom-share-links
-assinecarta.com.br,b3.com.br##.sociais
 atptour.com##.icon-email
 atribuna.com.br,ebc.com.br,engeplus.com.br,forbes.com.br##.compartilhamento
 auction.co.kr##.sare-sns
@@ -641,7 +639,6 @@ avtoradio.ru##.ok
 avtoradio.ru##.vk
 avtoradio.ru,franceantilles.fr,hindustantimes.com,rtl.fr##.tw
 axios.com##.leading-0
-axios.com##[data-vars-event-name="share_view"]
 bafoeg-rechner.de,studis-online.de##.ston-shareicn
 baidu.com,findagrave.com,locataire.dossierfacile.logement.gouv.fr#@#.share-list
 bambulab.com#@#.social-buttons-container
@@ -667,8 +664,8 @@ birminghammail.co.uk,bristolpost.co.uk,dailyrecord.co.uk,dailystar.co.uk,irishst
 birminghammail.co.uk,bristolpost.co.uk,dailyrecord.co.uk,dailystar.co.uk,irishstar.com,liverpoolecho.co.uk,manchestereveningnews.co.uk,mirror.co.uk,stokesentinel.co.uk,themirror.com,walesonline.co.uk##.SocialFollowBar_wrapper__h4k_D
 bismarcktribune.com,chippewa.com,columbustelegram.com,journalstar.com,pantagraph.com,qctimes.com,siouxcityjournal.com,wcfcourier.com###preferredSource
 bitly.com,knivesout.jp#@#.share-btn
+biz-journal.jp###vertical_sns
 bizgate.nikkei.com##.c-single-sns
-blackmagicdesign.com##.gf-socials
 bleedingcool.com###bc_sharing_is_caring
 bleedingcool.com###google_follow
 blog.mozilla.org##.ft-c-post-share
@@ -695,7 +692,6 @@ business-standard.com##.whtsclick
 businessday.ng##.join-whatsapp
 businessinsider.com##.brands-social
 businessinsider.com##.mi-logo-social-container
-businesstoday.in##.rhs_fixwhtsapp
 butenunbinnen.de##.article-addons
 buyee.jp##.sns_list
 buzzap.jp##.sbmk_left
@@ -711,6 +707,7 @@ capital.gr##.controls
 card.discover.com#@#.share-widget
 careofcarl.fi#@#.share_wrapper
 carexpert.co.nz##._19v7sel2
+carnewschina.com##.b-preferred-source
 cars.com##.global-footer-social-buttons
 cbc.ca##.engagement-widgets
 cbsnews.com##.content__google
@@ -729,7 +726,6 @@ chess.com##.navigation-footer-platforms-component
 chinadaily.com.cn##.three-right
 chosun.com##.article-control-bar
 chunithm.sega.jp#@#.sns-share
-cies.ch,dailynews24.in,dutchcowboys.nl,rbth.com,whoopsee.it##.social-wrapper
 cio.com##.social-share-sticky-menu
 citynews.ca##.add-trusted-source
 ciudad.com.ar,eltrecetv.com.ar,lithub.com,tn.com.ar##.social_links
@@ -777,6 +773,7 @@ cyprus-mail.com##social-share-links
 dagbladet.no,seher.no,sol.no#@#.share-icons-bottom
 daily.jstor.org##.top-bar-right
 dailyboulder.com,echonewshub.com,jugomobile.com,myelectricsparks.com,statestories.com,thartribune.com,ubitennis.com##.t-shared-sec
+dailyboulder.com,echonewshub.com,jugomobile.com,scienceinhand.com,thartribune.com,thedailyadda.com,thegamepost.com,townflex.com##.e-shared-sec
 dailymail.co.uk###articleIconLinksContainer
 dailymail.co.uk##.container-3zJLP
 dailymail.co.uk##.dms-puff
@@ -804,7 +801,6 @@ deezer.com#@#.share-message
 depor.com##.nav__story-social-network
 dermatologytimes.com,drive.com.au##.react-share__ShareButton
 derstandard.at,derstandard.de##.js-article-tool-socialshare-menu
-designboom.com##.page--byline--icons
 dictionary.cambridge.org##.i-facebook
 digitaltrends.com###menu-2021-social
 dikidi.net#@#.item-shares
@@ -814,7 +810,6 @@ dissapore.com##._social-share
 docusign.com#@##social-share
 dolarhoy.com##.header__redes
 doodle.com#@#.SocialMediaLinks
-downloadsource.net##.socials-vertical
 dr.dk##.dre-sticky-share-band
 drive.ru#@#.article-social-container
 drugs.com##.ddc-footer-column-social
@@ -824,7 +819,6 @@ ea.com##ea-social-links
 eadaily.com##.feed
 ebc.com.br##.redes-sociais-header
 ecohustler.com##.zine-share-sidebar
-economictimes.indiatimes.com##.sharePbanner
 edition.cnn.com##.social-share_labelled-list__share-links
 elcolombiano.com##.contenedor-google-noticias
 elcomercio.com##.single-layout__community-social
@@ -839,7 +833,6 @@ elpais.com.uy##.Page-actions-wrapper
 elpais.com.uy##.SocialLink
 elperiodico.com,sport.es##.ft-mol-rrss-column
 elplural.com##.btn-whatsapp
-eltecolote.org,melmagazine.com,mississippifreepress.org,orlandoweekly.com,prismreports.org,sacurrent.com,thefrisc.com,worldcrunch.com##.social-navigation
 em.com.br##.edm-bottom-social
 emol.com###cuDetalle_cuBarraSocial_redesSociales
 empflix.com,tnaflix.com###share-dropdown
@@ -898,10 +891,9 @@ france24.com##.a-share-button
 francetvinfo.fr##.social-zone__wrapper
 free18.net#@#.addthis_default_style
 freebeacon.com##.article-share-icons
-freepressjournal.in##.social-account
-freepressjournal.in##.wrap_cont
 freesvg.org##.footer-social-big
 freesvg.org,giro.com,rainn.org#@#.footer-social
+freethoughtnow.org,navalnews.com,weisradio.com##.elementor-widget-share-buttons
 gab.com#@#.gab-bttn
 gadgets360.com##.gsocialbar
 gadgets360.com##.story_social_share
@@ -923,7 +915,6 @@ gamingbolt.com##.tag-social-media
 gastrojournal.ch,myanimelist.net##.footer-social-media
 gazetawroclawska.pl##.atomsArticleFoot__socialMedia
 geki-cine.jp,heiwa-9inday.jp,hypnosismic-anime.com,idolmaster-official.jp,mamodan-plus.clony.co.jp,monsterhunternow.belugacpn.jp,ranking.sanrio.co.jp,ufret.jp#@#a[href^="https://twitter.com/intent/tweet?"]
-gematsu.com##.gematsu-footer__social
 genbeta.com,vidaextra.com,xataka.com.mx##.menu-follow
 genius.com##div[class^="ShareButtons_"]
 getcomics.org##.post-footer-shr
@@ -1007,7 +998,6 @@ insider-gaming.com##.aspect-400-600
 interfax.ru##.header__soc
 interior.ru#@#.pinterest-wrapper
 iodonna.it##.eltdf-woo-social-share-holder
-irozhlas.cz##.m-follow
 israelnationalnews.com##.header-nav-addons-link
 it-daily.net##.ns-buttons
 jetbrains.com##[data-test="social-list"]
@@ -1028,7 +1018,7 @@ kicker.de##.kick__article__social
 kingjamesbibleonline.org#@#.social-sec
 kioskpolis.pl#@#.footer__socials
 knewz.com,politico.eu,revolvermag.com##.social-items
-knivesout.jp###Jtwitter
+knowablemagazine.org,leouve.com.br,newskarnataka.com,ric.com.br,securityaffairs.com,ucl.ac.uk##.social-media-links
 koimoi.com##.btn-whatsup
 kosu.org,suntimes.com,tageblatt.de##.SocialLink
 krone.at##.al__socials
@@ -1056,7 +1046,6 @@ liberoquotidiano.it###dropdown-trigger
 lifehacker.com##[data-ga-element="social-link"]
 lifehacker.ru##.share-button__container
 lifestyleasia.com##.pre-footer_instagram
-lifewire.com##.mm-nav-footer__social
 limesonline.com##.lms-socialbar
 listennotes.com###ln-side-share-div
 locals.com##.support-now
@@ -1212,6 +1201,7 @@ omgubuntu.co.uk##.omg-hero-button__link
 omgubuntu.co.uk##.omg-socials
 oneindia.com##.goog-one-news
 onlinelibrary.wiley.com##.share-access__ctrl
+open.online##.container-meta-social
 openspeedtest.com###footBox2
 operawire.com##.page-social-share
 oracle.com##.scl-icons
@@ -1219,6 +1209,7 @@ orf.at##.share-dialog
 oricon.co.jp##.block-sub-sns
 oshiete.ai#@#.snsBox
 osxdaily.com###subscribe_box
+outlookindia.com##.rm-social-share
 overclock3d.net##.socials-container
 overwolf.com##.creator-social
 paparazzi.com.ar##.entry-sharer
@@ -1233,7 +1224,6 @@ petsmart.com#@#.icon-facebook2
 petsmart.com,ranking.sanrio.co.jp#@#a[href^="https://www.facebook.com/sharer/sharer.php"]
 phonandroid.com##.social-networks
 phonearena.com,quiverquant.com##.google-news-follow
-phys.org##.socials-wrapper
 pixeldrain.com#@#.sharebar
 pixivision.net##._floated-bottom-bar
 pixivision.net##._follow-us-card
@@ -1243,6 +1233,8 @@ pmc.ncbi.nlm.nih.gov##.ncbi-footer__icon-section
 podbean.com#@#.share-podcast
 poder360.com.br##.fixed-list
 poder360.com.br##.navigation-menu__social-media
+poiein.gr##.widget_custom_html:has(.facebook-like-box)
+poiein.gr##.widget_custom_html:has(.widget-social-follow)
 politico.com##.social-tools__list
 politico.eu##.navigation-simple__list
 polygon.com##.w-sharing-bottom
@@ -1273,12 +1265,10 @@ rbth.com##.follows-channel
 reason.com##.rcom-social-tools
 reuters.com###toolbar-item-parent-share-12
 reuters.com##.social-links-module__wrap-links__Zxr2b
-reuters.com##[data-testid="SharingSymbols"]
 reuters.com##div[class^="social__container_"]
 revistaforum.com.br##.btn-seguinos-gnews
 rfa.org###storytoptools
 rg.ru##.StoryContentMainShare_root__LRFwu
-ricetta.it##.alert
 ringsidenews.com##.rsn-bluesky-bar
 ringsidenews.com##.rsn-single-actions
 ringsidenews.com##.social_holder
@@ -1297,15 +1287,20 @@ salzburg24.at##.social-details
 sammobile.com##.google-preferred-news-source-cta
 sanmarinortv.sm#@#.article-share-cnt
 science.org##.news-article__share
-scmp.com##[data-qa="ArticleGoogleNewsButton-Container"]
+scienceinhand.com,thedailyadda.com##.l-shared-sec
 search.brave.com#@#.share-button-wrapper
 secretchicago.com,secretldn.com##.author-share-buttons
+securityweek.com##.zox-foot-soc
+securityweek.com##.zox-post-soc-list
+securityweek.com##.zox-top-soc-wrap
 sfgate.com##[aria-label="Share from Email"]
 shattered.io##.sh-preferred-sources
 shattered.io##.share-icons
 sheknows.com,spy.com##.o-social-list__item
+shironet.mako.co.il##.FBLikeWrapper
 sibnet.ru###telegram_push
 sicnoticias.pt##.share-toggle-wrapper
+simpleflying.com##.header-preferred-source
 skidrowreloaded.com###communication
 slashdot.org##.nav-social
 sleepfoundation.org##.sh_space.share
@@ -1314,6 +1309,7 @@ sltrib.com###google-preferred
 smashingmagazine.com##.meta-box--share
 smbc-comics.com#@##sharebar
 sme.sk##.social-dialog-wrapper
+smithsonianmag.com##.share-control
 sn.at##.social-detail
 sordum.org##.sbar_social_div
 sorrisi.com##.tvsc-social-share
@@ -1404,8 +1400,6 @@ tomshardware.com##.image-widthsetter[style="max-width:676px;"]
 tomshardware.com##.socialite-widget-ul
 torrentsafe.com###addthisimage
 triblive.com##.navbar-right
-tribune.com.pk##.sidebar-social-icons
-tribune.com.pk##.story-social-icons
 trthaber.com##.social-links-container
 trueachievements.com##.fa-comments
 tuba.pl#@#.social-popup
