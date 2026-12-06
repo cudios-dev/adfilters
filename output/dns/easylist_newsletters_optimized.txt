@@ -1,5 +1,5 @@
 # Title: EasyList Newsletters (Optimized) (DNS/hosts format)
-# Version: 2026-11-29T11:18:48Z
+# Version: 2026-12-06T11:15:13Z
 # Homepage: https://github.com/cudios-dev/adfilters
 # Domains: 24
 #

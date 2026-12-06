@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: EasyList Notifications (Optimized)
 ! Description: Intersection of AdGuard optimized annoyances and EasyList Notifications.
-! Version: 2026-11-29T11:18:48Z
+! Version: 2026-12-06T11:15:13Z
 ! Expires: 1 day (update frequency)
 ! Homepage: https://github.com/cudios-dev/adfilters
 ! License: MIT
@@ -144,11 +144,11 @@ adspecials.us,ajanlatok.hu,akcniletak.cz,catalogosofertas.cl,catalogosofertas.co
 adspecials.us,ajanlatok.hu,akcniletak.cz,catalogosofertas.cl,catalogosofertas.com.ar,catalogosofertas.com.br,catalogosofertas.com.co,catalogosofertas.com.ec,catalogosofertas.com.mx,catalogosofertas.com.pe,catalogueoffers.co.uk,catalogueoffers.com.au,flugblattangebote.at,flyerdeals.ca,folderz.nl,folhetospromocionais.com,folletosofertas.es,gazetki.pl,kundeavisogtilbud.no,ofertelecatalog.ro,offertevolantini.it,promocatalogues.fr,promotiez.be,promotions.ae,prospektangebote.de,reklambladerbjudanden.se,tilbudsaviseronline.dk##.js-page-promotion-container
 agoda.com##.redirectToAppBar
 airasia.com##.QRPopUp__QRPopUpWrapper-sc-8gx7le-0
-aliexpress.com,aliexpress.us###header-float-banner
 aljazeera.com##.user-accounts-tooltip.closable
 aljazeera.com,aljazeera.net##.nudge
 amazon.com##.sparkle-container
 apkpure.com,apkpure.net##.chrome-install-pop
+app.dealroom.co##.new-app-banner
 app.uniswap.org##+js(set-session-storage-item, hideMobileAppPromoBanner, true)
 asbclassic.co.nz,envirowaste.co.nz,harmoney.co.nz,harmoney.com.au,mstream.io,rocketlabusa.com,underconsideration.com#@#.push-wrap:not(body):not(html)
 asia.nikkei.com,businesspost.ie,rappler.com##body:style(height: auto !important; overflow: auto !important)
@@ -170,14 +170,14 @@ bestbuy.com##body:style(margin-top:0px !important)
 bing.com##.b_bnp_bopc
 booking.com##.gta-link-track
 boredpanda.com,citizen.com,coincodex.com##.get-app
+bunnings.co.nz,bunnings.com.au##div > div > .pr-3.bg-layer-neutral
 business-standard.com##.notification-col
-businessinsider.com,insider.com##.app-button
-businessinsider.com,insider.com##body:style(overflow: auto !important; position: initial !important;)
 canva.com##body:style(overflow: auto !important; position: initial !important;)
 cba24n.com.ar##view-firebase-prompt
 chaturbate.com##.RoomSignupPopup
 cheaptickets.com,orbitz.com,travelocity.com,wotif.com##.CustomerNotificationsWrapper
 chess.com##.ready-to-play-banner-component
+citynews.ca##.promo-module
 cnet.com##.c-globalModal
 cnet.com##body:style(height: auto !important; overflow: auto !important)
 coincodex.com##.download-coincodex-app
@@ -252,7 +252,6 @@ instagram.com##+js(set-session-storage-item, loggedOutCTAIsShown, 1)
 instagram.com##._acc8
 investing.com,waifulabs.com##.bottom-0.fixed
 izi.travel##.app_message
-izumi.jp###s_header[style="top: 84px;"]:style(top: 0 !important;)
 joinhandshake.com,online.rsb.ru#@#.notifications-wrapper
 jp-m.banggood.com##+js(rc, show-app-bar, , stay)
 klipy.com##.z-\[60\]
@@ -260,6 +259,7 @@ kogan.com###footer-native-banner
 ktoo.org##+js(set-cookie, modalDismissed, 1)
 lemon8-app.com##.pc-reflow
 levels.fyi##.download-app-promo-module-scss-module__g5Zuta__downloadAppPromoContent
+levels.fyi##body:style(overflow: auto !important; position: initial !important;)
 lightinthebox.com##.top_open_app
 lightnovelworld.com##html:style(overflow: auto !important;)
 linkedin.com##.windows-app-upsell
@@ -282,7 +282,6 @@ m.economictimes.com##body,html:style(overflow: auto !important; position: initia
 m.iyf.tv##.container:has(> div.download-title)
 m.kaskus.co.id##+js(set-session-storage-item, open_in_browser, 1)
 m.twitch.tv##+js(set-session-storage-item, twilight.custom-smart-banner-dismissed, true)
-m.yelp.be,m.yelp.ca,m.yelp.co.jp,m.yelp.co.nz,m.yelp.co.uk,m.yelp.com,m.yelp.com.au,m.yelp.com.br,m.yelp.com.mx,m.yelp.com.tr,m.yelp.com.tw,m.yelp.cz,m.yelp.de,m.yelp.dk,m.yelp.es,m.yelp.fi,m.yelp.fr,m.yelp.ie,m.yelp.it,m.yelp.nl,m.yelp.no,m.yelp.pt,m.yelp.se##body,html:style(overflow: auto !important; position: initial !important;)
 mail.google.com###sdppromo
 makemytrip.com##body:style(overflow: unset !important)
 makerworld.com##body:style(overflow: auto !important; position: initial !important;)
@@ -297,6 +296,7 @@ msn.com##views-promo-card
 my-best.com##[href="https://mybest.go.link/dW75E"]
 myanimelist.net##.footer-app
 mydramalist.com##+js(rc, smartbanner-active, body)
+myhome.nifty.com##.bottom-follow-modal
 mypenndentist.org##+js(set-cookie, undefinedpopup-pdfpcouponoffer, 1)
 newegg.com##.our-apps
 news18.com##+js(acis, serviceworker.register)
@@ -307,9 +307,11 @@ newsmax.com###SMSbanner
 newsmaxbalkans.al,newsmaxbalkans.com,newsmaxpolska.pl##.app-social-box
 nextdoor.com##body:style(overflow: auto !important; position: initial !important;)
 noovo.info##+js(set-cookie, pushNotifications_popup_displayed_v2, true)
+nzpost.co.nz###block-applaunchbanner
 onedio.com##+js(set-cookie, o-push-alert, 1)
 onlineradiobox.com##.playmarket
 openstreetmap.org,rescuetime.com#@#.web-notification
+opto.sic.pt##.socials-stores
 otvet.mail.ru#@#.js-notifications-button
 patreon.com##+js(aeld, touchmove, preventDefault)
 paypal.com###PPAppDownloadBannerContainer
@@ -342,7 +344,6 @@ safeway.ca#@#.mobile-app-banner
 sammobile.com##+js(set-local-storage-item, request-permission-modal, 1)
 sauna-ikitai.com##.l-headerApp
 search.brave.com###usage-metrics-notice
-sfgate.com##.row1:has([aria-label="Get our ad-free app"])
 shop-apotheke.com##+js(set-session-storage-item, ErxModal, true)
 shufoo.net##+js(rc, is-hidden, body)
 sigmalive.com##+js(set-local-storage-item, push-notifications, no)
@@ -371,7 +372,6 @@ thestar.com##+js(rc, kumulos-background-mask-blur, , stay)
 threads.com##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 threads.net##+js(set-session-storage-item, barcelona_mobile_upsell_state, 1)
 tiktok.com##+js(set-session-storage-item, webapp_first_open_cta, 1)
-tokubai.co.jp###float_web2app_smart_phone_wrapper
 tour.ne.jp###appPopUpBanner
 toy-people.com###notification_alert_container
 trip.com##.m-chromePlugin__pop-wrap
